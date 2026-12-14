@@ -1,0 +1,137 @@
+{
+  "DEMO-A": {
+    "name": "微澜 · 轻卷造型棒",
+    "en": "Ripple Wand",
+    "spec": {
+      "型号": "W-26",
+      "颜色": "雾青",
+      "材质": "陶瓷",
+      "商品尺寸": "26 × 3 cm"
+    },
+    "summary": "有买家说发尾容易打滑 #101，也有人觉得卷度保持不到午后 #102。",
+    "check": "先确认卷筒直径和可调温度，再对照自己想要的卷度。",
+    "reviews": [
+      {
+        "review_id": 101,
+        "parent_asin": "DEMO-A",
+        "rating": 2,
+        "text": "The ends kept slipping off the barrel, especially on my shorter layers.",
+        "zh": "短层次的发尾总从卷筒上滑下来。",
+        "review_date_utc": "2025-05-01",
+        "helpful_vote": 6
+      },
+      {
+        "review_id": 102,
+        "parent_asin": "DEMO-A",
+        "rating": 2,
+        "text": "I curled my hair at breakfast and the waves fell flat by lunch.",
+        "zh": "早饭时做的卷发，中午就塌了。",
+        "review_date_utc": "2025-05-02",
+        "helpful_vote": 5
+      },
+      {
+        "review_id": 103,
+        "parent_asin": "DEMO-A",
+        "rating": 5,
+        "text": "I have fine hair. The waves lasted until the next morning.",
+        "zh": "我头发细，波浪卷一直保持到第二天早上。",
+        "review_date_utc": "2025-05-03",
+        "helpful_vote": 4
+      },
+      {
+        "review_id": 104,
+        "parent_asin": "DEMO-A",
+        "rating": 4,
+        "text": "The handle never slipped, even when I switched hands.",
+        "zh": "换手时握柄也没打滑。",
+        "review_date_utc": "2025-05-04",
+        "helpful_vote": 3
+      },
+      {
+        "review_id": 105,
+        "parent_asin": "DEMO-A",
+        "rating": 3,
+        "text": "The heat dial is easy to read but the cable is short.",
+        "zh": "温度刻度清楚，不过电线有点短。",
+        "review_date_utc": "2025-05-05",
+        "helpful_vote": 2
+      },
+      {
+        "review_id": 106,
+        "parent_asin": "DEMO-A",
+        "rating": 4,
+        "text": "It took ten minutes to style my short hair.",
+        "zh": "我的短发花了十分钟就做好造型了。",
+        "review_date_utc": "2025-05-06",
+        "helpful_vote": 1
+      }
+    ]
+  },
+  "DEMO-B": {
+    "name": "细雨 · 随行喷雾瓶",
+    "en": "Mist Bottle",
+    "spec": {
+      "型号": "M-08",
+      "容量": "80 毫升",
+      "材质": "塑料"
+    },
+    "summary": "有买家反馈倒放时瓶盖漏水 #201，另有买家说喷头按下后不回弹 #202。",
+    "check": "如果需要随身携带，先核实瓶盖密封方式。",
+    "reviews": [
+      {
+        "review_id": 201,
+        "parent_asin": "DEMO-B",
+        "rating": 1,
+        "text": "The cap leaks when the bottle is upside down in my bag.",
+        "zh": "放在包里倒过来时，瓶盖会漏水。",
+        "review_date_utc": "2025-05-01",
+        "helpful_vote": 6
+      },
+      {
+        "review_id": 202,
+        "parent_asin": "DEMO-B",
+        "rating": 2,
+        "text": "The spray button stuck after three days.",
+        "zh": "用了三天，喷头按下去就弹不起来了。",
+        "review_date_utc": "2025-05-02",
+        "helpful_vote": 5
+      },
+      {
+        "review_id": 203,
+        "parent_asin": "DEMO-B",
+        "rating": 4,
+        "text": "The mist is even and there is no leak when upright.",
+        "zh": "水雾很均匀，直立放置时没有漏水。",
+        "review_date_utc": "2025-05-03",
+        "helpful_vote": 4
+      },
+      {
+        "review_id": 204,
+        "parent_asin": "DEMO-B",
+        "rating": 5,
+        "text": "A single squeeze covers the front of my hair.",
+        "zh": "按一下就能喷湿前面的头发。",
+        "review_date_utc": "2025-05-04",
+        "helpful_vote": 3
+      },
+      {
+        "review_id": 205,
+        "parent_asin": "DEMO-B",
+        "rating": 3,
+        "text": "The bottle fits in my coat pocket.",
+        "zh": "瓶子能放进外套口袋。",
+        "review_date_utc": "2025-05-05",
+        "helpful_vote": 2
+      },
+      {
+        "review_id": 206,
+        "parent_asin": "DEMO-B",
+        "rating": 4,
+        "text": "No plastic smell after a quick rinse.",
+        "zh": "简单冲洗后没有塑料味。",
+        "review_date_utc": "2025-05-06",
+        "helpful_vote": 1
+      }
+    ]
+  }
+}
